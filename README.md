@@ -15,11 +15,7 @@ A minimal, fast to-do task manager built with **React 19**, **Vite 6**, **Tailwi
 
 ## Snapshots
 
-> Add your screenshots to a `docs/` folder and link them below:
->
-> | Light Mode | Dark Mode |
-> | :---: | :---: |
-> | `docs/light-mode.png` | `docs/dark-mode.png` |
+![Cadence — Minimal Off-White & Orange Theme](docs/light-mode.png)
 
 ## Keyboard Shortcuts
 
